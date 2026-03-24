@@ -74,7 +74,7 @@ class ChatTileWidget extends StatelessWidget {
               children: [
                 CircleAvatar(
                   radius: 28,
-                  backgroundImage: NetworkImage(chat.avatar),
+                  backgroundImage: NetworkImage(chat.avatar ?? ''),
                   backgroundColor: avatarBorder,
                 ),
                 if (chat.isOnline)
@@ -108,7 +108,7 @@ class ChatTileWidget extends StatelessWidget {
                     children: [
                       Expanded(
                         child: Text(
-                          chat.name,
+                          chat.name ?? 'Unknown',
                           style: TextStyle(
                             fontSize: 16,
                             fontWeight: FontWeight.w600,

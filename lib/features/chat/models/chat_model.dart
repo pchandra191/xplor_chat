@@ -11,6 +11,7 @@ class Chat extends Equatable {
   final int unreadCount;
   final bool isOnline;
   final bool isTyping;
+  final String? groupName;
 
   const Chat({
     required this.id,
@@ -22,6 +23,7 @@ class Chat extends Equatable {
     this.unreadCount = 0,
     this.isOnline = false,
     this.isTyping = false,
+    this.groupName,
   });
 
   Chat copyWith({
@@ -34,6 +36,7 @@ class Chat extends Equatable {
     int? unreadCount,
     bool? isOnline,
     bool? isTyping,
+    String? groupName,
   }) {
     return Chat(
       id: id ?? this.id,
@@ -45,6 +48,7 @@ class Chat extends Equatable {
       unreadCount: unreadCount ?? this.unreadCount,
       isOnline: isOnline ?? this.isOnline,
       isTyping: isTyping ?? this.isTyping,
+      groupName: groupName,
     );
   }
 
@@ -73,6 +77,7 @@ class Chat extends Equatable {
       'unreadCount': unreadCount,
       'isOnline': isOnline,
       'isTyping': isTyping,
+      'groupName': groupName,
     };
   }
 
@@ -87,5 +92,6 @@ class Chat extends Equatable {
         unreadCount,
         isOnline,
         isTyping,
+        groupName,
       ];
 }
